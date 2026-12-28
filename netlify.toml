@@ -1,0 +1,14 @@
+# Netlify: connect the repo and it builds with these settings.
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # NEXT_PUBLIC_SITE_URL is set in the Netlify site settings (Environment variables)
+
+# the static 404 page for unknown addresses
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404

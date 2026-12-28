@@ -1,0 +1,80 @@
+/* Case study pages: no 3D scene here, a quiet aurora glow at the top instead. */
+.cs { position: relative; padding: 140px 0 80px; isolation: isolate; }
+.cs::before {
+  content: ''; position: absolute; inset: 0 0 auto 0; height: 720px; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(60% 70% at 15% 0%, rgba(139, 92, 246, 0.22), transparent 70%),
+    radial-gradient(45% 60% at 85% 10%, rgba(34, 211, 238, 0.14), transparent 70%);
+}
+
+.cs-hero { display: grid; gap: 18px; margin-bottom: 56px; }
+.cs-back { display: inline-flex; gap: 8px; width: fit-content; color: var(--text-2); font-size: 0.92rem; padding: 6px 0; }
+.cs-back:hover { color: #fff; }
+.cs-kicker { display: inline-flex; width: fit-content; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--stroke); background: var(--glass); color: var(--text-2); }
+.cs-kicker::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--grad); }
+.cs-hero h1 { font: 600 clamp(2.8rem, 7vw, 5.6rem)/0.98 var(--display); letter-spacing: -0.045em; margin: 6px 0 0; }
+.cs-lede { margin: 0; max-width: 760px; font-size: clamp(1.1rem, 1.8vw, 1.35rem); line-height: 1.5; color: var(--text-2); }
+
+.cs-meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 2fr); gap: 0; margin: 18px 0 0; padding: 0; overflow: hidden; }
+.cs-meta > div { padding: 18px 20px; border-left: 1px solid var(--stroke); display: grid; gap: 8px; align-content: start; }
+.cs-meta > div:first-child { border-left: 0; }
+.cs-meta dd { margin: 0; font-weight: 500; }
+
+.cs-demo { margin-bottom: 96px; }
+.cs-demo-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
+.cs-demo-head h2 { margin: 0 0 4px; font: 600 1.5rem/1.2 var(--display); letter-spacing: -0.02em; }
+.cs-demo-head p { margin: 0; color: var(--text-2); }
+
+.cs-body { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 56px; align-items: start; }
+.cs-toc { position: sticky; top: 110px; display: grid; gap: 12px; }
+.cs-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; border-left: 1px solid var(--stroke); }
+.cs-toc a { display: block; padding: 6px 0 6px 16px; margin-left: -1px; border-left: 1px solid transparent; color: var(--text-2); font-size: 0.92rem; }
+.cs-toc a:hover { color: #fff; border-left-color: var(--violet-2); }
+
+.cs-article { display: grid; gap: 64px; max-width: 780px; }
+.cs-article section { scroll-margin-top: 110px; }
+.cs-article h2 { margin: 0 0 18px; font: 600 clamp(1.6rem, 3vw, 2.2rem)/1.1 var(--display); letter-spacing: -0.03em; }
+.cs-article p { margin: 0 0 14px; color: var(--text-2); font-size: 1.05rem; line-height: 1.7; }
+.cs-article h3 { margin: 0 0 8px; font: 600 1.08rem/1.3 var(--display); color: var(--text); }
+.cs-blocks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.cs-block { padding: 22px; border-radius: 16px; }
+.cs-block p { margin: 0; font-size: 0.97rem; line-height: 1.6; }
+.cs-hard { padding: 4px 0 4px 20px; border-left: 2px solid transparent; border-image: var(--grad) 1; margin-bottom: 22px; }
+.cs-hard p { margin: 0; }
+
+.cs-end { display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px; margin-top: 110px; }
+.cs-next, .cs-card { position: relative; display: grid; gap: 10px; align-content: start; padding: 28px; border-radius: var(--radius); transition: border-color 0.3s, transform 0.3s var(--ease); }
+.cs-next:hover, .cs-card:hover { border-color: var(--stroke-2); transform: translateY(-3px); }
+.cs-next b { font: 600 clamp(1.8rem, 3.4vw, 2.6rem)/1 var(--display); letter-spacing: -0.035em; }
+.cs-next > span:not(.label), .cs-card-lede { color: var(--text-2); max-width: 520px; }
+.cs-next i, .cs-card i { position: absolute; top: 24px; right: 26px; font-style: normal; color: var(--muted); transition: color 0.3s, transform 0.3s var(--ease); }
+.cs-next:hover i { color: #fff; transform: translateX(4px); }
+.cs-card:hover i { color: #fff; transform: translate(3px, -3px); }
+.cs-cta { padding: 28px; border-radius: var(--radius); display: grid; gap: 10px; align-content: start; }
+.cs-cta h2 { margin: 0; font: 600 1.5rem/1.15 var(--display); letter-spacing: -0.02em; }
+.cs-cta p { margin: 0 0 8px; color: var(--text-2); }
+.cs-cta .btn { width: fit-content; }
+
+.cs-index { list-style: none; padding: 0; margin-top: 0; margin-bottom: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.cs-card b { font: 600 clamp(1.6rem, 2.6vw, 2.1rem)/1.05 var(--display); letter-spacing: -0.03em; }
+.cs-card-foot { color: var(--muted); font-size: 0.8rem; margin-top: 6px; }
+
+@media (max-width: 1000px) {
+  .cs-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cs-meta > div { border-left: 0; border-top: 1px solid var(--stroke); }
+  .cs-meta > div:nth-child(-n + 2) { border-top: 0; }
+  .cs-meta > div:nth-child(even) { border-left: 1px solid var(--stroke); }
+  .cs-meta > div:nth-child(3) { grid-column: 1 / -1; }
+  .cs-meta-stack { grid-column: 1 / -1; border-left: 0 !important; }
+  .cs-body { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .cs-toc { position: static; }
+  .cs-toc ol { display: flex; flex-wrap: wrap; gap: 6px; border: 0; }
+  .cs-toc a { border: 1px solid var(--stroke); border-radius: 999px; padding: 6px 12px; margin: 0; font-size: 0.85rem; }
+  .cs-end { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .cs { padding-top: 112px; }
+  .cs-blocks, .cs-index { grid-template-columns: minmax(0, 1fr); }
+  .cs-demo { margin-bottom: 64px; }
+  .cs-article { gap: 48px; }
+}
