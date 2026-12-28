@@ -1,38 +1,43 @@
-# Abdurahmon Rahmatjonov · portfolio
+# Hi, I'm Abdurahmon Rahmatjonov
 
-Next.js 16 (static export), React 19, TypeScript and React Three Fiber.
-Russian (default) at `/`, English at `/en`, Uzbek at `/uz`. The resume at `/resume` is in English.
+**Web & Mobile Developer · Next.js · React Native · SAP Business One**
+Tashkent, Uzbekistan · Available for new projects
 
-## Run locally
+I build business software on top of SAP Business One: Next.js admin platforms and React Native apps for dealers, sales teams, warehouses and cashiers. So far I have shipped 40+ business apps, 10 of them in React Native.
 
-```bash
-npm install
-npm run dev        # http://localhost:3000
-npm run build      # static site in out/
-```
+[Email me](mailto:abdurahmonrahmatjonov89@gmail.com) · [Resume (PDF)](public/Abdurahmon_Rahmatjonov_Resume.pdf)
 
-## Where things live
+## Experience
 
-| What | Where |
-|---|---|
-| Resume, experience, projects (English) | `src/content/portfolio.ts` |
-| Their Russian and Uzbek text | `src/content/l10n/ru.ts`, `uz.ts` |
-| Case studies | `src/content/cases/en.ts`, `ru.ts`, `uz.ts`; order in `src/content/index.ts` |
-| Interface text | `src/i18n/dict/en.ts`, `ru.ts`, `uz.ts` |
-| Lab demos | `src/modules/lab/<demo>/` |
-| Link-preview images | drawn at build time by `src/app/og/[name]/route.tsx` |
+| | Company | Period |
+|---|---|---|
+| **Web / App Developer** | D-Software | Sep 2026 – present |
+| **Frontend Developer** | Business Intelligence Solutions, an official SAP Business One partner | May 2024 – Aug 2026 |
 
-Demo links: `/#lab/kometa` opens the Lab on that demo (ids in `src/modules/lab/ids.ts`).
+## Selected work
 
-## Deploy
+| Project | What it does | My role |
+|---|---|---|
+| **D-Diller** | Dealer platform: a Next.js admin panel and a React Native field app | Core developer |
+| **D POS** | Multi-branch point of sale that syncs with SAP Business One | Lead developer |
+| **Novza CRM** | Call center, instalments, finance and operations for a retail group | Core developer |
+| **Silver Glass** | ERP with 60+ screens for a glass factory, from sales order to delivery | Lead developer |
+| **Credo** | Instalment sales and collections for an electronics retailer | Lead developer |
+| **Ventum** | React Native app for a factory floor: purchasing, warehouse, production | Lead developer |
 
-The site is plain static files in `out/`, so any static host works. Set
-`NEXT_PUBLIC_SITE_URL` to the real address first (see `.env.example`): link previews,
-the sitemap and canonical links need it.
+These are private client systems. This repository holds my portfolio site, with case studies and demos rebuilt with made-up data.
 
-- **Vercel:** import the repo, add `NEXT_PUBLIC_SITE_URL` under Environment Variables, deploy. No other settings.
-- **Netlify:** import the repo; `netlify.toml` already sets the build. Add `NEXT_PUBLIC_SITE_URL` in Site settings.
-- **Cloudflare Pages:** build command `npm run build`, output directory `out`, plus the variable.
+## Tech
 
-After the first deploy, check a link preview with the Telegram bot @WebpageBot or
-https://www.opengraph.xyz, and submit `/sitemap.xml` in Google Search Console.
+- **Core:** TypeScript, JavaScript, React 19, Next.js (App Router), React Native
+- **State and data:** TanStack Query, Zustand, Redux Toolkit, React Hook Form, Zod, Socket.IO
+- **UI:** Tailwind CSS, Ant Design, shadcn/Radix, Framer Motion, Reanimated, Three.js / React Three Fiber
+- **Mobile:** React Native CLI, Expo, OneSignal, MMKV, Android and iOS releases
+- **Business:** SAP Business One, SAP Service Layer, ApexCharts, ExcelJS, jsPDF
+- **Backend and tools:** Node.js, Express, SQLite, Supabase, Git, Claude Code, ChatGPT
+
+**Languages:** Uzbek (native), English (A2), Russian (A2)
+
+---
+
+<sub>To run or deploy the portfolio site, see the [developer notes](docs/DEVELOPMENT.md).</sub>
