@@ -5,7 +5,8 @@
 
 [build.environment]
   NODE_VERSION = "22"
-  # NEXT_PUBLIC_SITE_URL is set in the Netlify site settings (Environment variables)
+  # the real address: link previews, canonical links and the sitemap use it
+  NEXT_PUBLIC_SITE_URL = "https://abdurahmonrahmatjonov.netlify.app"
 
 # the static 404 page for unknown addresses
 [[redirects]]

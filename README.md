@@ -5,7 +5,7 @@ Tashkent, Uzbekistan · Available for new projects
 
 I build business software on top of SAP Business One: Next.js admin platforms and React Native apps for dealers, sales teams, warehouses and cashiers. So far I have shipped 40+ business apps, 10 of them in React Native.
 
-[Email me](mailto:abdurahmonrahmatjonov89@gmail.com) · [Resume (PDF)](public/Abdurahmon_Rahmatjonov_Resume.pdf)
+**[Portfolio website](https://abdurahmonrahmatjonov.netlify.app/en)** · [Email me](mailto:abdurahmonrahmatjonov89@gmail.com) · [Resume (PDF)](public/Abdurahmon_Rahmatjonov_Resume.pdf)
 
 ## Experience
 
@@ -25,7 +25,7 @@ I build business software on top of SAP Business One: Next.js admin platforms an
 | **Credo** | Instalment sales and collections for an electronics retailer | Lead developer |
 | **Ventum** | React Native app for a factory floor: purchasing, warehouse, production | Lead developer |
 
-These are private client systems. This repository holds my portfolio site, with case studies and demos rebuilt with made-up data.
+These are private client systems. My [portfolio site](https://abdurahmonrahmatjonov.netlify.app/en) has [case studies](https://abdurahmonrahmatjonov.netlify.app/en/work) and [live demos](https://abdurahmonrahmatjonov.netlify.app/en#lab) rebuilt with made-up data.
 
 ## Tech
 

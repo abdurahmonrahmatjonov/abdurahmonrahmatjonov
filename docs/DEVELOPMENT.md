@@ -31,7 +31,7 @@ The site is plain static files in `out/`, so any static host works. Set
 the sitemap and canonical links need it.
 
 - **Vercel:** import the repo, add `NEXT_PUBLIC_SITE_URL` under Environment Variables, deploy. No other settings.
-- **Netlify:** import the repo; `netlify.toml` already sets the build. Add `NEXT_PUBLIC_SITE_URL` in Site settings.
+- **Netlify:** import the repo; `netlify.toml` already sets the build and `NEXT_PUBLIC_SITE_URL`. Live at https://abdurahmonrahmatjonov.netlify.app; change the address there if the domain changes.
 - **Cloudflare Pages:** build command `npm run build`, output directory `out`, plus the variable.
 
 After the first deploy, check a link preview with the Telegram bot @WebpageBot or
